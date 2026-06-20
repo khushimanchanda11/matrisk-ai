@@ -1,0 +1,6 @@
+Scenario,Description,Expected_PnL_USD,VaR_95_USD,VaR_99_USD,TVaR_99.5_USD,Max_Loss_USD
+rare_earth_crisis,40% reduction in rare earth supply (2010 China quota analogu,-334422719.0,576579320.0,748431583.0,929562745.0,1467934870.0
+steel_quality_shift,Structural steel quality degradation +20% defect rate,-430830084.0,742131638.0,963690887.0,1195990754.0,1887606541.0
+climate_corrosion,Accelerated coastal corrosion from rising salinity,-475607585.0,835472487.0,1094078718.0,1369551461.0,2193963789.0
+recycled_mandate,Mandatory 50% recycled content regulation,-115973634.0,284332919.0,390939564.0,502947415.0,804359601.0
+novel_alloy_disruption,Novel high-entropy alloy displaces conventional steel in key,-182015083.0,311820279.0,404311094.0,500775555.0,787266047.0

@@ -1,0 +1,79 @@
+project:
+  name: MatRisk AI
+  version: "1.0"
+  description: "Dual-domain AI system integrating material science into financial risk models"
+
+data:
+  raw_dir: data/raw
+  processed_dir: data/processed
+  features_dir: data/features
+  datasets:
+    material_properties: DS1_material_properties_5500.csv
+    commodity_prices: DS2_commodity_prices_10yr.csv
+    bridge_data: DS3_infrastructure_bridges_5000.csv
+    crossdomain_features: DS4_crossdomain_features_daily.csv
+    element_prices: DS5_element_prices_monthly.csv
+    failure_events: DS6_historical_failures_2000.csv
+
+physics:
+  elastic_consistency_tol: 0.05
+  poisson_lower: -1.0
+  poisson_upper: 0.5
+  min_bulk_modulus: 0.0
+  min_shear_modulus: 0.0
+  min_density: 0.0
+  paris_law_C_range: [1e-15, 1e-5]
+  paris_law_m_range: [1.5, 5.0]
+
+models:
+  cgnn:
+    hidden_dim: 128
+    n_conv_layers: 3
+    n_fc_layers: 2
+    dropout: 0.1
+    lr: 1e-3
+    epochs: 150
+    batch_size: 64
+    cutoff_radius: 8.0
+
+  pinn:
+    hidden_dim: 256
+    n_layers: 4
+    physics_loss_weight: 0.5
+    lr: 5e-4
+    epochs: 100
+
+  wgan:
+    latent_dim: 64
+    n_elements: 40
+    n_critics: 5
+    gp_lambda: 10.0
+    lr_g: 1e-4
+    lr_d: 1e-4
+    epochs: 200
+
+  survival:
+    n_layers: 3
+    hidden_dim: 64
+    dropout: 0.2
+    lr: 1e-3
+    epochs: 100
+
+  ensemble:
+    optuna_trials: 50
+    cv_folds: 5
+
+financial:
+  commodity_train_window: 252
+  commodity_val_window: 63
+  commodity_test_window: 21
+  rebalance_freq: 21
+  transaction_cost_bps: 10
+  sharpe_target: 0.5
+  concordance_target: 0.70
+  tvar_confidence: 0.995
+  mc_paths: 10000
+
+mlflow:
+  tracking_uri: "mlruns"
+  experiment_name: "MatRisk_AI"

@@ -1,0 +1,9 @@
+{
+  "expected_annual_loss_USD": 248358625.0,
+  "VaR_95_USD": 352632430.0,
+  "VaR_99_USD": 455212319.0,
+  "VaR_99.5_USD": 521757626.0,
+  "TVaR_99.5_USD": 731166021.0,
+  "lambda_annual": 299.5872,
+  "n_paths": 10000.0
+}

@@ -1,0 +1,14 @@
+{
+  "A": {
+    "sharpe": -0.746,
+    "hit_rate": 0.48
+  },
+  "AB": {
+    "sharpe": -0.771,
+    "hit_rate": 0.478
+  },
+  "ABC": {
+    "sharpe": -0.811,
+    "hit_rate": 0.476
+  }
+}

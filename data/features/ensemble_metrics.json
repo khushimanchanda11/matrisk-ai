@@ -1,0 +1,18 @@
+{
+  "formation_energy_per_atom_eV": {
+    "xgb_mae": 0.007931478666060884,
+    "lgb_mae": 0.008454216905163844
+  },
+  "band_gap_eV": {
+    "xgb_mae": 0.01287980877967123,
+    "lgb_mae": 0.015208233396260139
+  },
+  "bulk_modulus_GPa": {
+    "xgb_mae": 0.7832274526515337,
+    "lgb_mae": 0.8125039371058779
+  },
+  "shear_modulus_GPa": {
+    "xgb_mae": 0.5771016204924815,
+    "lgb_mae": 0.6104404353252957
+  }
+}

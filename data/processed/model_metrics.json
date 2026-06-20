@@ -1,0 +1,38 @@
+{
+  "cgnn_mae": {
+    "formation_energy_per_atom_eV": 1.2247,
+    "band_gap_eV": 1.8869,
+    "bulk_modulus_GPa": 16.8055,
+    "shear_modulus_GPa": 16.8822
+  },
+  "physics_compliance": {
+    "elastic_consistency_pct": 94.97354497354497,
+    "poisson_bounds_pct": 100.0,
+    "positivity_pct": 100.0,
+    "stability_pct": 94.17989417989418,
+    "overall_compliance_pct": 89.41798941798942,
+    "n_samples": 378,
+    "n_valid": 338.0
+  },
+  "backtest_ablation": {
+    "A_traditional": {
+      "sharpe": -0.994,
+      "hit_rate": 0.472,
+      "max_drawdown": -1.0,
+      "n_periods": 22617
+    },
+    "AB_with_material": {
+      "sharpe": -0.971,
+      "hit_rate": 0.476,
+      "max_drawdown": -1.0,
+      "n_periods": 22617
+    },
+    "ABC_full": {
+      "sharpe": -0.877,
+      "hit_rate": 0.477,
+      "max_drawdown": -1.0,
+      "n_periods": 22617
+    }
+  },
+  "cat_model_tvar": 731166021.0
+}
